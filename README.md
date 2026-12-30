@@ -32,8 +32,9 @@ Azure environment contains:
 - Provides network connectivity between VMs
 - Includes single subnet: default (10.0.0.0/25)
 #### 4. Domain Controller: DC-1
-  - Provides network connectivity between VMs
-  - Includes a single subnet: default (10.0.0.0/25)
+- Windows Server 2022
+- Private IP: 10.0.0.4 (static)
+- Runs AD DS and DNS for lab.local
 #### 5. Client Machine: CLIENT-1
 - Windows 10/11 Pro
 - Private IP: 10.0.0.5
