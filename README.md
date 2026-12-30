@@ -29,7 +29,7 @@ Azure environment contains:
 #### 2. Resource Group: azure-lab
   - Logical container for all AD lab resources
 #### 3. Virtual Network: AD_VNet (10.0.0.0/24)
-- Provides network connectibity between VMs
+- Provides network connectivity between VMs
 - Includes single subnet: default (10.0.0.0/25)
 #### 4. Domain Controller: DC-1
   - Provides network connectivity between VMs
